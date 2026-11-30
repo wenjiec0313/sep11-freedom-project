@@ -21,6 +21,13 @@
 * more x value = to the right, less x value =  to the left
 * more y value = up less y value = down
 * add command is how to insert things like text and sprite
+### 11/29/26 
+* added my first sprite using add command
+* use loadSprite command
+* gave the image a codename for example, i named my sprite blinky you can use sprite("Blinky") instead of writing the png/image name
+* noticed how after each setting/command is a comma, looks like in kaboom they use commas instead of semi-colons.
+
+
 
 
 
