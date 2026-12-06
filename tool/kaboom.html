@@ -16,5 +16,17 @@ add([
 sprite("Blinky"),
 pos(80,40),
 
+
 ]);
+
+loadSprite("Bomb","bomb.jpg")
+add([
+sprite("Bomb"),
+pos(150,200),
+area(),
+"Bomb",
+]);
+onClick("Bomb", () => {
+    destroyAll("Bomb")
+});
 </script>

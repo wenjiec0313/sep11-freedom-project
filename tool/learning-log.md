@@ -26,6 +26,11 @@
 * use loadSprite command
 * gave the image a codename for example, i named my sprite blinky you can use sprite("Blinky") instead of writing the png/image name
 * noticed how after each setting/command is a comma, looks like in kaboom they use commas instead of semi-colons.
+### 12/6/26
+* Tagging, giving sprites "tags" that categorize these sprites giving them the same properties as other sprites with the same tag
+* This can help you add uniqueness to your game, more of the same components but different cosmetic 
+* Used destroy all to create a bomb.png that explodes and deletes itself after being clicked
+* Used Onclick,Area(), which gives it a area/hitbox of the whole jpg which can be clicked on, and destroy all
 
 
 
